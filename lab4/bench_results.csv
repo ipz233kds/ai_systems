@@ -1,0 +1,5 @@
+label,model,concurrency,requests,errors,ttft_p50_s,ttft_p95_s,tokens_per_s_per_user_p50,throughput_tokens_per_s,reasoning
+before,lab4-before,1,8,0,2.273,2.342,39.3,22.0,False
+before,lab4-before,2,8,0,3.714,6.034,42.4,33.7,False
+after,lab4-after,1,8,0,2.203,2.262,59.5,27.9,False
+after,lab4-after,2,8,0,2.668,3.912,61.3,47.2,False
